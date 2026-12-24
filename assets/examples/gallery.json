@@ -1,0 +1,773 @@
+[
+  {
+    "id": "demo-pauvre-riche",
+    "title": "Du petit quartier à la grande villa",
+    "category": "Transformation pauvre → riche",
+    "hook": "Il n’avait presque rien… et tout a basculé en un instant.",
+    "story": "Un garçon pauvre vit dans une petite maison. Un jour, il découvre un objet mystérieux qui change complètement sa vie. Il devient progressivement riche, achète une grande maison et transforme son apparence.",
+    "city": "newyork",
+    "cityName": "New York",
+    "format": "9:16",
+    "quality": 480,
+    "width": 480,
+    "height": 854,
+    "duration": 21.48,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Le point de départ",
+        "locationType": "modest_home",
+        "duration": 2.46
+      },
+      {
+        "number": 2,
+        "title": "La découverte",
+        "locationType": "modest_home",
+        "duration": 3.96
+      },
+      {
+        "number": 3,
+        "title": "La transformation",
+        "locationType": "modest_home",
+        "duration": 2.46
+      },
+      {
+        "number": 4,
+        "title": "La grande maison",
+        "locationType": "villa",
+        "duration": 2.46
+      },
+      {
+        "number": 5,
+        "title": "La nouvelle apparence",
+        "locationType": "villa",
+        "duration": 2.46
+      },
+      {
+        "number": 6,
+        "title": "La grande maison",
+        "locationType": "villa",
+        "duration": 3.96
+      },
+      {
+        "number": 7,
+        "title": "La transformation",
+        "locationType": "villa",
+        "duration": 3.72
+      }
+    ],
+    "cast": [
+      {
+        "id": "hugo",
+        "name": "Hugo"
+      }
+    ],
+    "characters": [
+      "hugo"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-pauvre-riche.mp4",
+    "poster": "/assets/examples/demo-pauvre-riche.jpg",
+    "sourceCreationId": "vc-c50a86a95046",
+    "renderedAt": "2026-12-24T16:14:06.340Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 21.48,
+      "width": 480,
+      "height": 854,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 3555572,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-ecole",
+    "title": "Le grand jour à l’école",
+    "category": "Histoire scolaire",
+    "hook": "Ce jour-là, devant toute l’école, tout pouvait basculer.",
+    "story": "Léa est une élève timide qui a peur de répondre en classe. Un matin, sa professeure lui confie un exposé devant toute l'école. Elle travaille dur, répète chaque soir et finit par présenter un projet brillant. Toute la classe l'applaudit et Léa devient la nouvelle déléguée.",
+    "city": "paris",
+    "cityName": "Paris",
+    "format": "16:9",
+    "quality": 480,
+    "width": 854,
+    "height": 480,
+    "duration": 37.12,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Tout commence",
+        "locationType": "school",
+        "duration": 7.42
+      },
+      {
+        "number": 2,
+        "title": "Le grand moment",
+        "locationType": "school",
+        "duration": 4.65
+      },
+      {
+        "number": 3,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 3.56
+      },
+      {
+        "number": 4,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 3.56
+      },
+      {
+        "number": 5,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 5.03
+      },
+      {
+        "number": 6,
+        "title": "Le grand moment",
+        "locationType": "school",
+        "duration": 5.45
+      },
+      {
+        "number": 7,
+        "title": "Le grand moment",
+        "locationType": "school",
+        "duration": 7.45
+      }
+    ],
+    "cast": [
+      {
+        "id": "lea",
+        "name": "Léa"
+      },
+      {
+        "id": "sofia",
+        "name": "Sofia"
+      }
+    ],
+    "characters": [
+      "lea",
+      "sofia"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-ecole.mp4",
+    "poster": "/assets/examples/demo-ecole.jpg",
+    "sourceCreationId": "vc-cfc36c4514bb",
+    "renderedAt": "2026-12-24T16:18:11.018Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 37.125,
+      "width": 854,
+      "height": 480,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 6547045,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-fantastique",
+    "title": "La cité derrière la porte",
+    "category": "Histoire fantastique",
+    "hook": "Derrière cette porte se cache un monde que personne n’a jamais vu.",
+    "story": "Sacha trouve une porte lumineuse cachée derrière le parc de son quartier. Il l'ouvre et découvre une ville flottante habitée par des créatures étranges. Une tempête de cristaux menace de tout détruire. Sacha et une jeune guide courageuse unissent leurs forces pour sauver la cité et rentrer chez eux.",
+    "city": "tokyo",
+    "cityName": "Tokyo",
+    "format": "9:16",
+    "quality": 480,
+    "width": 480,
+    "height": 854,
+    "duration": 42.74,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Tout commence",
+        "locationType": "park",
+        "duration": 7.42
+      },
+      {
+        "number": 2,
+        "title": "La découverte",
+        "locationType": "street",
+        "duration": 5.42
+      },
+      {
+        "number": 3,
+        "title": "La suite de l’histoire",
+        "locationType": "street",
+        "duration": 4.37
+      },
+      {
+        "number": 4,
+        "title": "La suite de l’histoire",
+        "locationType": "street",
+        "duration": 5.18
+      },
+      {
+        "number": 5,
+        "title": "La découverte",
+        "locationType": "street",
+        "duration": 6.64
+      },
+      {
+        "number": 6,
+        "title": "La suite de l’histoire",
+        "locationType": "street",
+        "duration": 5.99
+      },
+      {
+        "number": 7,
+        "title": "La conclusion",
+        "locationType": "street",
+        "duration": 7.72
+      }
+    ],
+    "cast": [
+      {
+        "id": "sacha",
+        "name": "Sacha"
+      },
+      {
+        "id": "nora",
+        "name": "Nora"
+      }
+    ],
+    "characters": [
+      "sacha",
+      "nora"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-fantastique.mp4",
+    "poster": "/assets/examples/demo-fantastique.jpg",
+    "sourceCreationId": "vc-7275b2441035",
+    "renderedAt": "2026-12-24T16:22:07.984Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 42.74,
+      "width": 480,
+      "height": 854,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 8223235,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-amitie",
+    "title": "Une amitié sous la pluie",
+    "category": "Histoire d’amitié",
+    "hook": "Ils étaient voisins… ils allaient devenir inséparables.",
+    "story": "Malik et Chloé sont voisins mais ils ne se parlent jamais. Un jour de pluie, le vélo de Chloé est cassé devant l'école. Malik l'aide à le réparer dans le parc. Ils rient, partagent un goûter et deviennent meilleurs amis pour la vie.",
+    "city": "london",
+    "cityName": "Londres",
+    "format": "1:1",
+    "quality": 480,
+    "width": 480,
+    "height": 480,
+    "duration": 42.47,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Tout commence",
+        "locationType": "modest_home",
+        "duration": 7.18
+      },
+      {
+        "number": 2,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 5.42
+      },
+      {
+        "number": 3,
+        "title": "Les efforts payent",
+        "locationType": "park",
+        "duration": 4.91
+      },
+      {
+        "number": 4,
+        "title": "La joie partagée",
+        "locationType": "park",
+        "duration": 5.69
+      },
+      {
+        "number": 5,
+        "title": "Les efforts payent",
+        "locationType": "park",
+        "duration": 7.45
+      },
+      {
+        "number": 6,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 5.18
+      },
+      {
+        "number": 7,
+        "title": "Le grand moment",
+        "locationType": "school",
+        "duration": 6.64
+      }
+    ],
+    "cast": [
+      {
+        "id": "malik",
+        "name": "Malik"
+      },
+      {
+        "id": "chloe",
+        "name": "Chloé"
+      }
+    ],
+    "characters": [
+      "malik",
+      "chloe"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-amitie.mp4",
+    "poster": "/assets/examples/demo-amitie.jpg",
+    "sourceCreationId": "vc-157818e6a6e6",
+    "renderedAt": "2026-12-24T16:24:52.226Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 42.47,
+      "width": 480,
+      "height": 480,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 5661576,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-famille",
+    "title": "Le dîner surprise",
+    "category": "Histoire familiale",
+    "hook": "Ce soir-là, toute la famille allait se souvenir de ce dîner.",
+    "story": "Inès et sa petite sœur vivent avec leur mère dans un appartement modeste. Leur mère travaille tard et rentre fatiguée chaque soir. Les deux sœurs préparent un dîner surprise pour son anniversaire. Quand leur mère découvre la table décorée, elle pleure de joie et toute la famille fête cette belle soirée.",
+    "city": "paris",
+    "cityName": "Paris",
+    "format": "9:16",
+    "quality": 480,
+    "width": 480,
+    "height": 854,
+    "duration": 37.95,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Le point de départ",
+        "locationType": "modest_home",
+        "duration": 6.11
+      },
+      {
+        "number": 2,
+        "title": "Les efforts payent",
+        "locationType": "modest_home",
+        "duration": 5.18
+      },
+      {
+        "number": 3,
+        "title": "Les efforts payent",
+        "locationType": "modest_home",
+        "duration": 5.45
+      },
+      {
+        "number": 4,
+        "title": "La découverte",
+        "locationType": "modest_home",
+        "duration": 4.37
+      },
+      {
+        "number": 5,
+        "title": "La suite de l’histoire",
+        "locationType": "modest_home",
+        "duration": 5.29
+      },
+      {
+        "number": 6,
+        "title": "La joie partagée",
+        "locationType": "modest_home",
+        "duration": 4.64
+      },
+      {
+        "number": 7,
+        "title": "La conclusion",
+        "locationType": "modest_home",
+        "duration": 6.91
+      }
+    ],
+    "cast": [
+      {
+        "id": "ines",
+        "name": "Inès"
+      },
+      {
+        "id": "lea",
+        "name": "Léa"
+      }
+    ],
+    "characters": [
+      "ines",
+      "lea"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-famille.mp4",
+    "poster": "/assets/examples/demo-famille.jpg",
+    "sourceCreationId": "vc-a03314c91167",
+    "renderedAt": "2026-12-24T16:28:00.976Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 37.959,
+      "width": 480,
+      "height": 854,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 5230401,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-humour",
+    "title": "La chute de skate",
+    "category": "Histoire humoristique",
+    "hook": "Il voulait juste impressionner ses amis. Rien ne s’est passé comme prévu.",
+    "story": "Théo veut impressionner ses amis au parc avec un tour de skate. Il s'élance, saute, mais atterrit dans un tas de feuilles. Un chien vole alors son sandwich et toute la bande court après lui. Finalement, le chien revient avec le sandwich et devient la mascotte du quartier.",
+    "city": "newyork",
+    "cityName": "New York",
+    "format": "16:9",
+    "quality": 480,
+    "width": 854,
+    "height": 480,
+    "duration": 35.07,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Tout commence",
+        "locationType": "park",
+        "duration": 6.08
+      },
+      {
+        "number": 2,
+        "title": "Plein d’énergie",
+        "locationType": "park",
+        "duration": 3.02
+      },
+      {
+        "number": 3,
+        "title": "La joie partagée",
+        "locationType": "park",
+        "duration": 6.1
+      },
+      {
+        "number": 4,
+        "title": "Au parc",
+        "locationType": "park",
+        "duration": 3.83
+      },
+      {
+        "number": 5,
+        "title": "Plein d’énergie",
+        "locationType": "park",
+        "duration": 5.02
+      },
+      {
+        "number": 6,
+        "title": "Au parc",
+        "locationType": "park",
+        "duration": 3.57
+      },
+      {
+        "number": 7,
+        "title": "La conclusion",
+        "locationType": "street",
+        "duration": 7.45
+      }
+    ],
+    "cast": [
+      {
+        "id": "theo",
+        "name": "Théo"
+      },
+      {
+        "id": "malik",
+        "name": "Malik"
+      }
+    ],
+    "characters": [
+      "theo",
+      "malik"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-humour.mp4",
+    "poster": "/assets/examples/demo-humour.jpg",
+    "sourceCreationId": "vc-5546a4aa7863",
+    "renderedAt": "2026-12-24T16:31:07.508Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 35.07,
+      "width": 854,
+      "height": 480,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 10904828,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-reussite",
+    "title": "Le rêve devient réalité",
+    "category": "Histoire de réussite",
+    "hook": "Derrière cette porte se cache un monde que personne n’a jamais vu.",
+    "story": "Yasmine travaille dans un petit magasin de quartier et rêve d'ouvrir son propre restaurant. Elle économise pendant des années et invente une recette secrète. Le jour de l'ouverture, une longue file d'attente se forme devant sa porte. Son restaurant devient le plus célèbre de la ville.",
+    "city": "dubai",
+    "cityName": "Dubaï",
+    "format": "9:16",
+    "quality": 480,
+    "width": 480,
+    "height": 854,
+    "duration": 40.34,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Le point de départ",
+        "locationType": "restaurant",
+        "duration": 6.91
+      },
+      {
+        "number": 2,
+        "title": "Le rêve devient réalité",
+        "locationType": "restaurant",
+        "duration": 5.45
+      },
+      {
+        "number": 3,
+        "title": "Le rêve devient réalité",
+        "locationType": "restaurant",
+        "duration": 3.56
+      },
+      {
+        "number": 4,
+        "title": "La suite de l’histoire",
+        "locationType": "street",
+        "duration": 4.91
+      },
+      {
+        "number": 5,
+        "title": "Le rêve devient réalité",
+        "locationType": "restaurant",
+        "duration": 6.37
+      },
+      {
+        "number": 6,
+        "title": "Le restaurant révélé",
+        "locationType": "restaurant",
+        "duration": 5.96
+      },
+      {
+        "number": 7,
+        "title": "La transformation",
+        "locationType": "restaurant",
+        "duration": 7.18
+      }
+    ],
+    "cast": [
+      {
+        "id": "yasmine",
+        "name": "Yasmine"
+      },
+      {
+        "id": "adam",
+        "name": "Adam"
+      }
+    ],
+    "characters": [
+      "yasmine",
+      "adam"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-reussite.mp4",
+    "poster": "/assets/examples/demo-reussite.jpg",
+    "sourceCreationId": "vc-dec33245ce01",
+    "renderedAt": "2026-12-24T16:34:58.733Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 40.34,
+      "width": 480,
+      "height": 854,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 9009433,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  },
+  {
+    "id": "demo-mystere",
+    "title": "Le trésor oublié",
+    "category": "Histoire mystérieuse",
+    "hook": "Une lettre oubliée. Un trésor caché. Une aventure qui commence.",
+    "story": "Nora découvre une lettre ancienne cachée dans le bureau de son grand-père. Elle indique un trésor enfoui sous la vieille école. Avec son ami Lucas, elle suit les indices dans les rues de la ville. Ils trouvent un coffre rempli de souvenirs de famille et comprennent que le vrai trésor est leur histoire.",
+    "city": "london",
+    "cityName": "Londres",
+    "format": "9:16",
+    "quality": 480,
+    "width": 480,
+    "height": 854,
+    "duration": 40.34,
+    "scenes": [
+      {
+        "number": 1,
+        "title": "Tout commence",
+        "locationType": "office",
+        "duration": 7.42
+      },
+      {
+        "number": 2,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 4.64
+      },
+      {
+        "number": 3,
+        "title": "À l’école",
+        "locationType": "school",
+        "duration": 3.56
+      },
+      {
+        "number": 4,
+        "title": "Les efforts payent",
+        "locationType": "street",
+        "duration": 5.18
+      },
+      {
+        "number": 5,
+        "title": "La découverte",
+        "locationType": "street",
+        "duration": 6.91
+      },
+      {
+        "number": 6,
+        "title": "Les efforts payent",
+        "locationType": "street",
+        "duration": 5.18
+      },
+      {
+        "number": 7,
+        "title": "Le grand moment",
+        "locationType": "school",
+        "duration": 7.45
+      }
+    ],
+    "cast": [
+      {
+        "id": "nora",
+        "name": "Nora"
+      },
+      {
+        "id": "lucas",
+        "name": "Lucas"
+      }
+    ],
+    "characters": [
+      "nora",
+      "lucas"
+    ],
+    "mode": "local",
+    "analyzer": "rules-v2",
+    "video": "/assets/examples/demo-mystere.mp4",
+    "poster": "/assets/examples/demo-mystere.jpg",
+    "sourceCreationId": "vc-2936f237b30a",
+    "renderedAt": "2026-12-24T16:38:39.514Z",
+    "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+    "audio": {
+      "music": true,
+      "sfx": true,
+      "voice": false,
+      "voiceProvider": null,
+      "ttsConfigured": false
+    },
+    "probe": {
+      "ok": true,
+      "duration": 40.34,
+      "width": 480,
+      "height": 854,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "fps": "24/1",
+      "size": 6089166,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2"
+    }
+  }
+]

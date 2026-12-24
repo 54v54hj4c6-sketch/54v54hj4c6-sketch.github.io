@@ -1,0 +1,97 @@
+{
+  "id": "demo-reussite",
+  "title": "Le rêve devient réalité",
+  "category": "Histoire de réussite",
+  "hook": "Derrière cette porte se cache un monde que personne n’a jamais vu.",
+  "story": "Yasmine travaille dans un petit magasin de quartier et rêve d'ouvrir son propre restaurant. Elle économise pendant des années et invente une recette secrète. Le jour de l'ouverture, une longue file d'attente se forme devant sa porte. Son restaurant devient le plus célèbre de la ville.",
+  "city": "dubai",
+  "cityName": "Dubaï",
+  "format": "9:16",
+  "quality": 480,
+  "width": 480,
+  "height": 854,
+  "duration": 40.34,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Le point de départ",
+      "locationType": "restaurant",
+      "duration": 6.91
+    },
+    {
+      "number": 2,
+      "title": "Le rêve devient réalité",
+      "locationType": "restaurant",
+      "duration": 5.45
+    },
+    {
+      "number": 3,
+      "title": "Le rêve devient réalité",
+      "locationType": "restaurant",
+      "duration": 3.56
+    },
+    {
+      "number": 4,
+      "title": "La suite de l’histoire",
+      "locationType": "street",
+      "duration": 4.91
+    },
+    {
+      "number": 5,
+      "title": "Le rêve devient réalité",
+      "locationType": "restaurant",
+      "duration": 6.37
+    },
+    {
+      "number": 6,
+      "title": "Le restaurant révélé",
+      "locationType": "restaurant",
+      "duration": 5.96
+    },
+    {
+      "number": 7,
+      "title": "La transformation",
+      "locationType": "restaurant",
+      "duration": 7.18
+    }
+  ],
+  "cast": [
+    {
+      "id": "yasmine",
+      "name": "Yasmine"
+    },
+    {
+      "id": "adam",
+      "name": "Adam"
+    }
+  ],
+  "characters": [
+    "yasmine",
+    "adam"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-reussite.mp4",
+  "poster": "/assets/examples/demo-reussite.jpg",
+  "sourceCreationId": "vc-dec33245ce01",
+  "renderedAt": "2026-12-24T16:34:58.733Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 40.34,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 9009433,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

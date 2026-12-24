@@ -1,0 +1,97 @@
+{
+  "id": "demo-amitie",
+  "title": "Une amitié sous la pluie",
+  "category": "Histoire d’amitié",
+  "hook": "Ils étaient voisins… ils allaient devenir inséparables.",
+  "story": "Malik et Chloé sont voisins mais ils ne se parlent jamais. Un jour de pluie, le vélo de Chloé est cassé devant l'école. Malik l'aide à le réparer dans le parc. Ils rient, partagent un goûter et deviennent meilleurs amis pour la vie.",
+  "city": "london",
+  "cityName": "Londres",
+  "format": "1:1",
+  "quality": 480,
+  "width": 480,
+  "height": 480,
+  "duration": 42.47,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Tout commence",
+      "locationType": "modest_home",
+      "duration": 7.18
+    },
+    {
+      "number": 2,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 5.42
+    },
+    {
+      "number": 3,
+      "title": "Les efforts payent",
+      "locationType": "park",
+      "duration": 4.91
+    },
+    {
+      "number": 4,
+      "title": "La joie partagée",
+      "locationType": "park",
+      "duration": 5.69
+    },
+    {
+      "number": 5,
+      "title": "Les efforts payent",
+      "locationType": "park",
+      "duration": 7.45
+    },
+    {
+      "number": 6,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 5.18
+    },
+    {
+      "number": 7,
+      "title": "Le grand moment",
+      "locationType": "school",
+      "duration": 6.64
+    }
+  ],
+  "cast": [
+    {
+      "id": "malik",
+      "name": "Malik"
+    },
+    {
+      "id": "chloe",
+      "name": "Chloé"
+    }
+  ],
+  "characters": [
+    "malik",
+    "chloe"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-amitie.mp4",
+  "poster": "/assets/examples/demo-amitie.jpg",
+  "sourceCreationId": "vc-157818e6a6e6",
+  "renderedAt": "2026-12-24T16:24:52.226Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 42.47,
+    "width": 480,
+    "height": 480,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 5661576,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

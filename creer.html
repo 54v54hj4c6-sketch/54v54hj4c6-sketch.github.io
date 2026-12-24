@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<script src="/js/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio de création · ViralCity AI</title>
+<meta name="description" content="Écris ton histoire, choisis tes personnages et ta ville : ViralCity AI génère ta vidéo 3D animée.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/OpenRunde-Semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/platform.css">
+<link rel="stylesheet" href="/css/viralcity-ai.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/addons/"}}</script>
+</head>
+<body class="app-body" data-page="create">
+<header class="nav app-nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ViralCity AI, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#16161A"/><g transform="translate(16 16) scale(1.1) translate(-12 -12)"><path d="M12 1.6l7.6 4.4-7.6 4.4-7.6-4.4z" fill="#3B9EFF"/><path d="M4.4 9.6l7.6 4.4v8.4l-7.6-4.4z" fill="#fff" opacity=".9"/><path d="M19.6 9.6v8.4L12 22.4V14z" fill="#fff" opacity=".45"/></g></svg>Viral<span class="city">City</span></a>
+    <div class="nav-r">
+      <span class="mode-chip" id="chip-llm" title="Mode d'analyse du récit">Chargement…</span>
+      <span class="mode-chip" id="chip-kling" title="Moteur vidéo Kling AI et crédits">Kling…</span>
+      <a class="nlog" href="/creations">Mes créations</a>
+      <button class="pill sm" type="button" id="btn-new">Nouvelle histoire</button>
+    </div>
+  </div>
+</header>
+
+<main class="app-main wrap">
+  <div class="app-progressline" aria-hidden="true"><i id="app-progress-fill"></i></div>
+  <div class="app-head">
+    <div>
+      <p class="eyebrow" id="step-eyebrow">Étape 1 sur 6 · Histoire</p>
+      <h1 id="step-heading">Quelle histoire veux-tu raconter ?</h1>
+      <p class="step-lead" id="step-lead">Décris ton histoire avec tes propres mots. L'intelligence artificielle comprendra les événements, les personnages, les changements de situation et les différentes scènes.</p>
+    </div>
+    <ol class="stepper" id="stepper" aria-label="Étapes de création"></ol>
+  </div>
+
+  <!-- STEP 1 : STORY -->
+  <section class="panel" data-step="0" id="panel-story">
+    <div class="story-layout">
+      <div class="card story-card">
+        <label class="field-label" for="story-input">Ton histoire</label>
+        <textarea id="story-input" class="story-input" rows="9" maxlength="6000" placeholder="Ex. : Un garçon pauvre vit dans une petite maison. Un jour, il découvre un objet mystérieux qui change complètement sa vie…" spellcheck="true"></textarea>
+        <div class="field-foot"><span id="story-count">0 signe</span><span>Écris librement : aucune limite de modèle, 6 000 signes maximum.</span></div>
+        <div class="trend-banner" id="trend-banner" hidden></div>
+      </div>
+      <aside class="card examples-card">
+        <h3>Besoin d'inspiration ?</h3>
+        <p>Choisis un exemple : il remplit la zone de texte et reste entièrement modifiable.</p>
+        <div class="example-list" id="story-examples"></div>
+      </aside>
+    </div>
+    <div class="card analysis-scope">
+      <h3>Ce que l'analyse comprend</h3>
+      <ul>
+        <li>Le début et la situation initiale</li>
+        <li>Les événements importants, dans l'ordre</li>
+        <li>Les personnages et leurs relations</li>
+        <li>Les changements de situation (pauvre → riche, timide → confiante…)</li>
+        <li>Les émotions de chaque scène</li>
+        <li>La fin de l'histoire</li>
+        <li>Les changements d'apparence nécessaires (tenue, accessoires, décor)</li>
+        <li>Les dialogues entre les personnages, écrits par l’analyse (ou générés localement sans clé)</li>
+        <li>Les plans de caméra : chaque scène est découpée en 2 ou 3 angles différents</li>
+        <li>La foule d’arrière-plan qui anime la ville, et une voix distincte par personnage</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STEP 2 : CHARACTERS -->
+  <section class="panel" data-step="1" id="panel-characters" hidden>
+    <div class="char-toolbar">
+      <div class="segmented" id="char-filters" role="tablist" aria-label="Filtrer les personnages">
+        <button type="button" class="on" data-filter="all">Tous</button>
+        <button type="button" data-filter="male">Masculins</button>
+        <button type="button" data-filter="female">Féminins</button>
+        <button type="button" data-filter="custom">Mes personnages</button>
+      </div>
+      <div class="char-actions">
+        <span class="sel-count" id="sel-count">0 / 4 sélectionné</span>
+        <button type="button" class="pill sm lime" id="btn-custom">+ Créer un personnage</button>
+      </div>
+    </div>
+    <div class="selected-bar" id="selected-bar" aria-live="polite"></div>
+    <div class="char-grid" id="char-grid"></div>
+    <p class="char-info">Clique sur un personnage pour le sélectionner et ouvrir son éditeur : aperçu 3D en direct, coiffure, yeux, peau, tenue, accessoires. Le premier personnage sélectionné est le héros principal.</p>
+  </section>
+
+  <!-- STEP 3 : CITY -->
+  <section class="panel" data-step="2" id="panel-city" hidden>
+    <div class="city-grid" id="city-grid"></div>
+    <div class="card city-note"><b>La ville définit l'univers.</b> Les lieux de tes scènes sont construits à partir d'elle : rue principale, parc, petite maison, grande villa, appartement luxueux, école, magasin, restaurant et bureau. Tes scènes ne restent pas dans un seul décor.</div>
+  </section>
+
+  <!-- STEP 4 : ANALYSIS -->
+  <section class="panel" data-step="3" id="panel-analysis" hidden>
+    <div class="card analyze-box" id="analyze-box">
+      <div class="analyze-top">
+        <div>
+          <h3>Prêt à analyser ?</h3>
+          <p>L'analyse lit toute l'histoire, identifie les personnages, les relations, les scènes, les changements d'apparence, les émotions et les environnements. Tu pourras tout vérifier avant de générer.</p>
+        </div>
+        <button type="button" class="pill lg lime" id="btn-analyze">Analyser mon histoire</button>
+      </div>
+      <div class="analyze-context" id="analyze-context"></div>
+      <div class="analyze-loading" id="analyze-loading" hidden><span class="spinner"></span><span id="analyze-loading-text">Lecture du récit et découpage en scènes…</span></div>
+      <div class="error-box" id="analyze-error" hidden></div>
+    </div>
+    <div id="analysis-result" hidden></div>
+  </section>
+
+  <!-- STEP 5 : GENERATION -->
+  <section class="panel" data-step="4" id="panel-generate" hidden>
+    <div class="gen-layout">
+      <div class="gen-options">
+        <div class="card">
+          <h3>1. Format de la vidéo</h3>
+          <div class="format-grid" id="format-grid">
+            <button type="button" class="format-card on" data-format="9:16"><span class="ratio r916"></span><b>9:16</b><small>Vertical · TikTok, Reels, Shorts</small><em>1080 × 1920</em></button>
+            <button type="button" class="format-card" data-format="16:9"><span class="ratio r169"></span><b>16:9</b><small>Horizontal · YouTube</small><em>1920 × 1080</em></button>
+            <button type="button" class="format-card" data-format="1:1"><span class="ratio r11"></span><b>1:1</b><small>Carré · fils d'actualité</small><em>1080 × 1080</em></button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>2. Qualité de rendu</h3>
+          <div class="quality-list" id="quality-list">
+            <label class="quality"><input type="radio" name="quality" value="480" checked><span><b>480p</b><small>Rendu rapide, idéal pour découvrir. 480 × 854 en 9:16.</small></span><em>~1 à 2 min</em></label>
+            <label class="quality"><input type="radio" name="quality" value="720"><span><b>720p</b><small>Bon équilibre entre netteté et temps de rendu. 720 × 1280 en 9:16.</small></span><em>~2 à 4 min</em></label>
+            <label class="quality"><input type="radio" name="quality" value="1080"><span><b>1080p</b><small>Haute qualité, rendu plus long. 1080 × 1920 en 9:16.</small></span><em>plus long</em></label>
+          </div>
+          <p class="fine">Les durées sont indicatives et dépendent de la charge du serveur. Chaque image est réellement rendue en 3D puis encodée en MP4 (H.264 + AAC).</p>
+        </div>
+      </div>
+      <aside class="card gen-summary" id="gen-summary"></aside>
+    </div>
+    <div class="gen-launch">
+      <button type="button" class="pill lg lime" id="btn-generate">Générer ma vidéo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <span class="fine" id="gen-launch-note">Le rendu démarre sur le serveur. Tu peux suivre chaque étape en temps réel.</span>
+    </div>
+    <div class="progress" id="gen-progress" hidden></div>
+  </section>
+
+  <!-- STEP 6 : PREVIEW & EDIT -->
+  <section class="panel" data-step="5" id="panel-preview" hidden>
+    <div class="preview-layout">
+      <div class="player-col">
+        <div class="player-frame" id="player-frame"><video id="final-video" controls playsinline preload="metadata"></video></div>
+        <div class="video-meta" id="video-meta"></div>
+        <div class="audio-note" id="audio-note"></div>
+        <div class="player-actions">
+          <a class="pill sm" id="btn-download" download>Télécharger le MP4</a>
+          <a class="pill sm lime" href="/creations">Publier / programmer</a>
+          <a class="pill sm" href="/creations">Mes vidéos</a>
+          <button class="pill sm" type="button" id="btn-restart-video">Recommencer la lecture</button>
+        </div>
+      </div>
+      <div class="side-col">
+        <div class="card scenes-card">
+          <div class="card-head"><h3>Scènes de la vidéo</h3><span class="fine" id="scenes-count"></span></div>
+          <ol class="scene-list" id="scene-list"></ol>
+        </div>
+        <div class="card edit-card">
+          <div class="card-head"><h3>Demander une modification</h3><span class="fine">Seules les scènes concernées sont régénérées</span></div>
+          <p class="edit-help">Décris ce que tu veux changer, avec tes mots. L'IA comprend la demande avec le contexte de l'histoire, cible les scènes et réassemble la vidéo sans casser le reste.</p>
+          <div class="edit-chips" id="edit-chips"></div>
+          <textarea id="edit-input" rows="3" maxlength="600" placeholder="Ex. : Change la tenue du personnage principal dans la troisième scène."></textarea>
+          <div class="edit-foot">
+            <button type="button" class="pill lg lime" id="btn-edit">Appliquer la modification</button>
+            <span class="fine" id="edit-hint">Les scènes non concernées sont conservées telles quelles.</span>
+          </div>
+          <div class="edit-feedback" id="edit-feedback" hidden></div>
+          <div class="error-box" id="edit-error" hidden></div>
+          <div class="progress" id="edit-progress" hidden></div>
+        </div>
+        <div class="card kling-card" id="kling-card">
+          <div class="card-head"><h3>Générer les plans avec Kling AI</h3><span class="fine" id="kling-credits"></span></div>
+          <p class="kling-note">Chaque scène de ton histoire peut être envoyée à Kling AI par son API officielle. Le résultat est un vrai clip vidéo, téléchargé sur ton projet, puis assemblé au format choisi.</p>
+          <div id="kling-ui" class="kling-panel" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="app-navbtns" id="app-navbtns">
+    <button type="button" class="pill ghost" id="btn-back">← Retour</button>
+    <button type="button" class="pill lg" id="btn-next">Continuer →</button>
+  </div>
+</main>
+
+<!-- CHARACTER EDITOR -->
+<dialog class="editor" id="editor" aria-label="Éditeur de personnage">
+  <div class="editor-inner">
+    <div class="editor-preview">
+      <iframe id="editor-frame" src="/stage.html?mode=character" title="Aperçu 3D en direct du personnage" loading="lazy"></iframe>
+      <div class="editor-preview-note"><span class="dot"></span>Aperçu 3D en direct · moteur ViralCity AI</div>
+      <div class="editor-preview-actions">
+        <button type="button" class="pill sm" data-pose="wave">Saluer</button>
+        <button type="button" class="pill sm" data-pose="idle">Poser</button>
+        <button type="button" class="pill sm" data-pose="cheer">Célébrer</button>
+      </div>
+    </div>
+    <div class="editor-form">
+      <div class="editor-head">
+        <div><p class="eyebrow">Éditeur de personnage</p><input id="ed-name" class="ed-name" type="text" maxlength="24" aria-label="Nom du personnage" placeholder="Nom du personnage"></div>
+        <button type="button" class="ed-close" id="ed-close" aria-label="Fermer l'éditeur">×</button>
+      </div>
+      <p class="ed-note"><b>Identité</b> (visage, peau, coiffure par défaut, silhouette) reste reconnaissable dans toutes les scènes. <b>Apparence</b> (tenue, chaussures, accessoires) peut évoluer automatiquement selon l'histoire.</p>
+      <div class="ed-controls" id="ed-controls"></div>
+      <div class="editor-foot">
+        <button type="button" class="pill ghost" id="ed-remove">Retirer de la sélection</button>
+        <button type="button" class="pill lg lime" id="ed-validate">Valider mon personnage</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/cookies.js" defer></script>
+<script type="module" src="/js/appshell.js"></script>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+  "id": "demo-pauvre-riche",
+  "title": "Du petit quartier à la grande villa",
+  "category": "Transformation pauvre → riche",
+  "hook": "Il n’avait presque rien… et tout a basculé en un instant.",
+  "story": "Un garçon pauvre vit dans une petite maison. Un jour, il découvre un objet mystérieux qui change complètement sa vie. Il devient progressivement riche, achète une grande maison et transforme son apparence.",
+  "city": "newyork",
+  "cityName": "New York",
+  "format": "9:16",
+  "quality": 480,
+  "width": 480,
+  "height": 854,
+  "duration": 21.48,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Le point de départ",
+      "locationType": "modest_home",
+      "duration": 2.46
+    },
+    {
+      "number": 2,
+      "title": "La découverte",
+      "locationType": "modest_home",
+      "duration": 3.96
+    },
+    {
+      "number": 3,
+      "title": "La transformation",
+      "locationType": "modest_home",
+      "duration": 2.46
+    },
+    {
+      "number": 4,
+      "title": "La grande maison",
+      "locationType": "villa",
+      "duration": 2.46
+    },
+    {
+      "number": 5,
+      "title": "La nouvelle apparence",
+      "locationType": "villa",
+      "duration": 2.46
+    },
+    {
+      "number": 6,
+      "title": "La grande maison",
+      "locationType": "villa",
+      "duration": 3.96
+    },
+    {
+      "number": 7,
+      "title": "La transformation",
+      "locationType": "villa",
+      "duration": 3.72
+    }
+  ],
+  "cast": [
+    {
+      "id": "hugo",
+      "name": "Hugo"
+    }
+  ],
+  "characters": [
+    "hugo"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-pauvre-riche.mp4",
+  "poster": "/assets/examples/demo-pauvre-riche.jpg",
+  "sourceCreationId": "vc-c50a86a95046",
+  "renderedAt": "2026-12-24T16:14:06.340Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 21.48,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 3555572,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

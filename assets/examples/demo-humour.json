@@ -1,0 +1,97 @@
+{
+  "id": "demo-humour",
+  "title": "La chute de skate",
+  "category": "Histoire humoristique",
+  "hook": "Il voulait juste impressionner ses amis. Rien ne s’est passé comme prévu.",
+  "story": "Théo veut impressionner ses amis au parc avec un tour de skate. Il s'élance, saute, mais atterrit dans un tas de feuilles. Un chien vole alors son sandwich et toute la bande court après lui. Finalement, le chien revient avec le sandwich et devient la mascotte du quartier.",
+  "city": "newyork",
+  "cityName": "New York",
+  "format": "16:9",
+  "quality": 480,
+  "width": 854,
+  "height": 480,
+  "duration": 35.07,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Tout commence",
+      "locationType": "park",
+      "duration": 6.08
+    },
+    {
+      "number": 2,
+      "title": "Plein d’énergie",
+      "locationType": "park",
+      "duration": 3.02
+    },
+    {
+      "number": 3,
+      "title": "La joie partagée",
+      "locationType": "park",
+      "duration": 6.1
+    },
+    {
+      "number": 4,
+      "title": "Au parc",
+      "locationType": "park",
+      "duration": 3.83
+    },
+    {
+      "number": 5,
+      "title": "Plein d’énergie",
+      "locationType": "park",
+      "duration": 5.02
+    },
+    {
+      "number": 6,
+      "title": "Au parc",
+      "locationType": "park",
+      "duration": 3.57
+    },
+    {
+      "number": 7,
+      "title": "La conclusion",
+      "locationType": "street",
+      "duration": 7.45
+    }
+  ],
+  "cast": [
+    {
+      "id": "theo",
+      "name": "Théo"
+    },
+    {
+      "id": "malik",
+      "name": "Malik"
+    }
+  ],
+  "characters": [
+    "theo",
+    "malik"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-humour.mp4",
+  "poster": "/assets/examples/demo-humour.jpg",
+  "sourceCreationId": "vc-5546a4aa7863",
+  "renderedAt": "2026-12-24T16:31:07.508Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 35.07,
+    "width": 854,
+    "height": 480,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 10904828,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

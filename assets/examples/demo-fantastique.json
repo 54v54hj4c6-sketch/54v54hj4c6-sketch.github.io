@@ -1,0 +1,97 @@
+{
+  "id": "demo-fantastique",
+  "title": "La cité derrière la porte",
+  "category": "Histoire fantastique",
+  "hook": "Derrière cette porte se cache un monde que personne n’a jamais vu.",
+  "story": "Sacha trouve une porte lumineuse cachée derrière le parc de son quartier. Il l'ouvre et découvre une ville flottante habitée par des créatures étranges. Une tempête de cristaux menace de tout détruire. Sacha et une jeune guide courageuse unissent leurs forces pour sauver la cité et rentrer chez eux.",
+  "city": "tokyo",
+  "cityName": "Tokyo",
+  "format": "9:16",
+  "quality": 480,
+  "width": 480,
+  "height": 854,
+  "duration": 42.74,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Tout commence",
+      "locationType": "park",
+      "duration": 7.42
+    },
+    {
+      "number": 2,
+      "title": "La découverte",
+      "locationType": "street",
+      "duration": 5.42
+    },
+    {
+      "number": 3,
+      "title": "La suite de l’histoire",
+      "locationType": "street",
+      "duration": 4.37
+    },
+    {
+      "number": 4,
+      "title": "La suite de l’histoire",
+      "locationType": "street",
+      "duration": 5.18
+    },
+    {
+      "number": 5,
+      "title": "La découverte",
+      "locationType": "street",
+      "duration": 6.64
+    },
+    {
+      "number": 6,
+      "title": "La suite de l’histoire",
+      "locationType": "street",
+      "duration": 5.99
+    },
+    {
+      "number": 7,
+      "title": "La conclusion",
+      "locationType": "street",
+      "duration": 7.72
+    }
+  ],
+  "cast": [
+    {
+      "id": "sacha",
+      "name": "Sacha"
+    },
+    {
+      "id": "nora",
+      "name": "Nora"
+    }
+  ],
+  "characters": [
+    "sacha",
+    "nora"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-fantastique.mp4",
+  "poster": "/assets/examples/demo-fantastique.jpg",
+  "sourceCreationId": "vc-7275b2441035",
+  "renderedAt": "2026-12-24T16:22:07.984Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 42.74,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 8223235,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<script src="/js/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Statistiques · ViralCity AI</title>
+<meta name="description" content="Statistiques réelles des vidéos ViralCity AI publiées sur les réseaux sociaux connectés.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/OpenRunde-Semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/platform.css">
+<link rel="stylesheet" href="/css/viralcity-ai.css">
+</head>
+<body class="app-body" data-page="stats">
+<header class="nav app-nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ViralCity AI, accueil"><span class="logo-word">ViralCity AI</span></a>
+    <div class="nav-r">
+      <a class="nlog" href="/" data-i18n="home">Accueil</a>
+      <a class="pill sm lime" href="/creer">+ <span data-i18n="create">Créer</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="app-main wrap">
+  <div class="app-head">
+    <div>
+      <p class="eyebrow">ViralCity AI</p>
+      <h1 data-i18n="statsTitle">Statistiques</h1>
+      <p class="step-lead" data-i18n="statsLead">Performances réelles des vidéos publiées sur tes comptes connectés.</p>
+    </div>
+    <button class="pill sm" type="button" id="stats-refresh" data-i18n="refresh">Actualiser</button>
+  </div>
+
+  <section class="app-section studio-stats" id="studio-stats" aria-live="polite">
+    <div class="section-head"><h2>Activité du studio</h2><button class="pill sm" type="button" id="studio-refresh">Actualiser</button></div>
+    <div id="studio-stats-content"><p class="fine">Chargement…</p></div>
+  </section>
+
+  <section class="app-section" id="credits-section" aria-live="polite">
+    <div class="section-head"><h2>Crédits de génération IA</h2></div>
+    <div id="credits-content"><p class="fine">Chargement…</p></div>
+  </section>
+
+  <section class="app-section" id="social-stats-section">
+    <div class="section-head"><h2>Performances sur les réseaux</h2></div>
+    <div id="stats-accounts" class="stat-accounts"></div>
+    <div id="stats-content" aria-live="polite"><p class="fine" data-i18n="loading">Chargement…</p></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ViralCity AI. Indépendant, non affilié à Roblox, TikTok, YouTube ou Instagram.</span>
+    <nav aria-label="Informations et navigation">
+      <a href="/creer">Créer ma vidéo</a>
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/confidentialite">Confidentialité</a>
+      <button type="button" data-cookie-settings>Cookies</button>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/js/cookies.js" defer></script>
+<script type="module" src="/js/appshell.js"></script>
+<script type="module" src="/js/stats.js"></script>
+</body>
+</html>

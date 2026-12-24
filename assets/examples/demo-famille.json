@@ -1,0 +1,97 @@
+{
+  "id": "demo-famille",
+  "title": "Le dîner surprise",
+  "category": "Histoire familiale",
+  "hook": "Ce soir-là, toute la famille allait se souvenir de ce dîner.",
+  "story": "Inès et sa petite sœur vivent avec leur mère dans un appartement modeste. Leur mère travaille tard et rentre fatiguée chaque soir. Les deux sœurs préparent un dîner surprise pour son anniversaire. Quand leur mère découvre la table décorée, elle pleure de joie et toute la famille fête cette belle soirée.",
+  "city": "paris",
+  "cityName": "Paris",
+  "format": "9:16",
+  "quality": 480,
+  "width": 480,
+  "height": 854,
+  "duration": 37.95,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Le point de départ",
+      "locationType": "modest_home",
+      "duration": 6.11
+    },
+    {
+      "number": 2,
+      "title": "Les efforts payent",
+      "locationType": "modest_home",
+      "duration": 5.18
+    },
+    {
+      "number": 3,
+      "title": "Les efforts payent",
+      "locationType": "modest_home",
+      "duration": 5.45
+    },
+    {
+      "number": 4,
+      "title": "La découverte",
+      "locationType": "modest_home",
+      "duration": 4.37
+    },
+    {
+      "number": 5,
+      "title": "La suite de l’histoire",
+      "locationType": "modest_home",
+      "duration": 5.29
+    },
+    {
+      "number": 6,
+      "title": "La joie partagée",
+      "locationType": "modest_home",
+      "duration": 4.64
+    },
+    {
+      "number": 7,
+      "title": "La conclusion",
+      "locationType": "modest_home",
+      "duration": 6.91
+    }
+  ],
+  "cast": [
+    {
+      "id": "ines",
+      "name": "Inès"
+    },
+    {
+      "id": "lea",
+      "name": "Léa"
+    }
+  ],
+  "characters": [
+    "ines",
+    "lea"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-famille.mp4",
+  "poster": "/assets/examples/demo-famille.jpg",
+  "sourceCreationId": "vc-a03314c91167",
+  "renderedAt": "2026-12-24T16:28:00.976Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 37.959,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 5230401,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

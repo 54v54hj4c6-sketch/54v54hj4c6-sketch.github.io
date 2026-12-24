@@ -1,0 +1,97 @@
+{
+  "id": "demo-mystere",
+  "title": "Le trésor oublié",
+  "category": "Histoire mystérieuse",
+  "hook": "Une lettre oubliée. Un trésor caché. Une aventure qui commence.",
+  "story": "Nora découvre une lettre ancienne cachée dans le bureau de son grand-père. Elle indique un trésor enfoui sous la vieille école. Avec son ami Lucas, elle suit les indices dans les rues de la ville. Ils trouvent un coffre rempli de souvenirs de famille et comprennent que le vrai trésor est leur histoire.",
+  "city": "london",
+  "cityName": "Londres",
+  "format": "9:16",
+  "quality": 480,
+  "width": 480,
+  "height": 854,
+  "duration": 40.34,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Tout commence",
+      "locationType": "office",
+      "duration": 7.42
+    },
+    {
+      "number": 2,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 4.64
+    },
+    {
+      "number": 3,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 3.56
+    },
+    {
+      "number": 4,
+      "title": "Les efforts payent",
+      "locationType": "street",
+      "duration": 5.18
+    },
+    {
+      "number": 5,
+      "title": "La découverte",
+      "locationType": "street",
+      "duration": 6.91
+    },
+    {
+      "number": 6,
+      "title": "Les efforts payent",
+      "locationType": "street",
+      "duration": 5.18
+    },
+    {
+      "number": 7,
+      "title": "Le grand moment",
+      "locationType": "school",
+      "duration": 7.45
+    }
+  ],
+  "cast": [
+    {
+      "id": "nora",
+      "name": "Nora"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas"
+    }
+  ],
+  "characters": [
+    "nora",
+    "lucas"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-mystere.mp4",
+  "poster": "/assets/examples/demo-mystere.jpg",
+  "sourceCreationId": "vc-2936f237b30a",
+  "renderedAt": "2026-12-24T16:38:39.514Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 40.34,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 6089166,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

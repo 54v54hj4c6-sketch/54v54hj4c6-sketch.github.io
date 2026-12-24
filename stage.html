@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<script src="/js/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio ViralCity AI</title>
+<style>
+@font-face{font-family:"Open Runde";src:url(/assets/fonts/OpenRunde-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Open Runde";src:url(/assets/fonts/OpenRunde-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Open Runde";src:url(/assets/fonts/OpenRunde-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+html,body{margin:0;height:100%;background:#0F0F11;overflow:hidden}
+#stage-wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#stage-canvas{display:block;border-radius:0;background:#0F0F11}
+body.preview #stage-canvas{border-radius:22px}
+</style>
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/addons/"}}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/viralcity-ai.css">
+</head>
+<body>
+<div id="stage-wrap"><canvas id="stage-canvas"></canvas></div>
+<script>if(new URLSearchParams(location.search).get('mode')==='character')document.body.classList.add('preview');</script>
+<script type="module" src="/js/engine/stage.js"></script>
+</body>
+</html>

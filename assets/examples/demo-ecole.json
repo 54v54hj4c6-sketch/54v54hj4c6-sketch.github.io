@@ -1,0 +1,97 @@
+{
+  "id": "demo-ecole",
+  "title": "Le grand jour à l’école",
+  "category": "Histoire scolaire",
+  "hook": "Ce jour-là, devant toute l’école, tout pouvait basculer.",
+  "story": "Léa est une élève timide qui a peur de répondre en classe. Un matin, sa professeure lui confie un exposé devant toute l'école. Elle travaille dur, répète chaque soir et finit par présenter un projet brillant. Toute la classe l'applaudit et Léa devient la nouvelle déléguée.",
+  "city": "paris",
+  "cityName": "Paris",
+  "format": "16:9",
+  "quality": 480,
+  "width": 854,
+  "height": 480,
+  "duration": 37.12,
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Tout commence",
+      "locationType": "school",
+      "duration": 7.42
+    },
+    {
+      "number": 2,
+      "title": "Le grand moment",
+      "locationType": "school",
+      "duration": 4.65
+    },
+    {
+      "number": 3,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 3.56
+    },
+    {
+      "number": 4,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 3.56
+    },
+    {
+      "number": 5,
+      "title": "À l’école",
+      "locationType": "school",
+      "duration": 5.03
+    },
+    {
+      "number": 6,
+      "title": "Le grand moment",
+      "locationType": "school",
+      "duration": 5.45
+    },
+    {
+      "number": 7,
+      "title": "Le grand moment",
+      "locationType": "school",
+      "duration": 7.45
+    }
+  ],
+  "cast": [
+    {
+      "id": "lea",
+      "name": "Léa"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofia"
+    }
+  ],
+  "characters": [
+    "lea",
+    "sofia"
+  ],
+  "mode": "local",
+  "analyzer": "rules-v2",
+  "video": "/assets/examples/demo-ecole.mp4",
+  "poster": "/assets/examples/demo-ecole.jpg",
+  "sourceCreationId": "vc-cfc36c4514bb",
+  "renderedAt": "2026-12-24T16:18:11.018Z",
+  "engine": "Viral City Engine · Three.js + Chromium headless + ffmpeg",
+  "audio": {
+    "music": true,
+    "sfx": true,
+    "voice": false,
+    "voiceProvider": null,
+    "ttsConfigured": false
+  },
+  "probe": {
+    "ok": true,
+    "duration": 37.125,
+    "width": 854,
+    "height": 480,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": "24/1",
+    "size": 6547045,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  }
+}

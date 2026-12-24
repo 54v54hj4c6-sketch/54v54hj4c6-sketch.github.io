@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<script src="/js/static-mode.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vidéos · ViralCity AI</title>
+<meta name="description" content="Retrouve tes vidéos 3D, regarde-les, programme leur publication sur TikTok, YouTube, Instagram et Facebook.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/OpenRunde-Semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/platform.css">
+<link rel="stylesheet" href="/css/viralcity-ai.css">
+</head>
+<body class="app-body" data-page="videos">
+<header class="nav app-nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ViralCity AI, accueil"><span class="logo-word">ViralCity AI</span></a>
+    <div class="nav-r">
+      <a class="nlog" href="/" data-i18n="home">Accueil</a>
+      <a class="pill sm lime" href="/creer">+ <span data-i18n="create">Créer</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="app-main wrap">
+  <div class="app-head">
+    <div>
+      <p class="eyebrow">ViralCity AI</p>
+      <h1 data-i18n="videosTitle">Bibliothèque</h1>
+      <p class="step-lead" data-i18n="videosLead">Retrouve, regarde, programme et publie tes vidéos 3D.</p>
+    </div>
+    <a class="pill sm lime" href="/creer">+ <span data-i18n="create">Créer</span></a>
+  </div>
+  <div class="library-toolbar" role="search" aria-label="Filtrer et trier la bibliothèque">
+    <input type="search" id="lib-search" placeholder="Rechercher un projet, un personnage, une ville…" aria-label="Rechercher dans la bibliothèque">
+    <select id="lib-filter" aria-label="Type de contenu">
+      <option value="all">Tout (vidéos et brouillons)</option>
+      <option value="video">Vidéos terminées</option>
+      <option value="draft">Brouillons et projets en cours</option>
+    </select>
+    <select id="lib-sort" aria-label="Trier">
+      <option value="recent">Plus récents</option>
+      <option value="oldest">Plus anciens</option>
+      <option value="title">Titre (A → Z)</option>
+    </select>
+  </div>
+  <div id="my-creations" class="my-grid" aria-live="polite"><p class="fine" data-i18n="loading">Chargement…</p></div>
+
+  <section class="app-section" id="posts-section">
+    <div class="section-head"><h2>Publications programmées</h2><a class="pill sm" href="/comptes">Calendrier</a></div>
+    <div id="my-posts" class="post-list" aria-live="polite"><p class="fine" data-i18n="loading">Chargement…</p></div>
+  </section>
+
+  <section class="app-section trends-mini" id="trends-section" hidden>
+    <div class="section-head"><h2 data-i18n="trendsTitle">Tendances</h2><button class="pill sm" type="button" id="trends-refresh" data-i18n="refresh">Actualiser</button></div>
+    <p class="step-lead" data-i18n="trendsLead">Sujets populaires réels et idées de vidéos courtes.</p>
+    <div id="trends-list" class="trend-grid"></div>
+  </section>
+
+  <p class="fine" style="margin-top:18px">Les brouillons sans vidéo restent enregistrés dans ce navigateur et sur le serveur : ouvre <a href="/creer" style="color:var(--lime)">le studio</a> pour continuer.</p>
+</main>
+
+<dialog class="gmodal" id="my-modal" aria-label="Lecture de la vidéo">
+  <button class="close" type="button" aria-label="Fermer" id="my-close">×</button>
+  <div class="gmodal-body">
+    <div class="player"><video id="my-video" controls playsinline preload="metadata"></video></div>
+    <div class="info">
+      <p class="cat" id="my-cat"></p>
+      <h3 id="my-title"></h3>
+      <div class="specs" id="my-specs"></div>
+      <div class="player-actions">
+        <a class="pill sm" id="my-download" download data-i18n="download">Télécharger</a>
+        <a class="pill sm lime" id="my-resume" href="/creer" data-i18n="resume">Reprendre</a>
+        <button class="pill sm" type="button" id="my-publish" data-i18n="publish">Publier</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="gmodal pub-modal" id="pub-modal" aria-label="Programmer la publication">
+  <button class="close" type="button" aria-label="Fermer" id="pub-close">×</button>
+  <form class="pub-form" id="pub-form" method="dialog">
+    <h3>Publier la vidéo</h3>
+    <p class="fine" id="pub-video-title"></p>
+    <fieldset class="pub-platforms" id="pub-platforms">
+      <legend data-i18n="platforms">Plateformes</legend>
+      <label><input type="checkbox" name="platform" value="tiktok" checked> TikTok</label>
+      <label><input type="checkbox" name="platform" value="youtube" checked> YouTube</label>
+      <label><input type="checkbox" name="platform" value="instagram"> Instagram</label>
+      <label><input type="checkbox" name="platform" value="facebook"> Facebook</label>
+    </fieldset>
+    <label class="pub-field"><span data-i18n="dateTime">Date et heure</span><input type="datetime-local" id="pub-when" required></label>
+    <label class="pub-field"><span data-i18n="caption">Légende</span><textarea id="pub-caption" rows="3" maxlength="2200"></textarea></label>
+    <p class="error-box" id="pub-error" hidden></p>
+    <div class="player-actions">
+      <button class="pill sm lime" type="submit" id="pub-submit" data-i18n="schedule">Programmer</button>
+      <button class="pill sm" type="button" id="pub-cancel" data-i18n="cancel">Annuler</button>
+    </div>
+  </form>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ViralCity AI. Indépendant, non affilié à Roblox, TikTok, YouTube ou Instagram.</span>
+    <nav aria-label="Informations et navigation">
+      <a href="/creer">Créer ma vidéo</a>
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/confidentialite">Confidentialité</a>
+      <button type="button" data-cookie-settings>Cookies</button>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/js/cookies.js" defer></script>
+<script type="module" src="/js/appshell.js"></script>
+<script type="module" src="/js/creations.js"></script>
+</body>
+</html>
